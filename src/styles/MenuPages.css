@@ -184,7 +184,7 @@ body {
 
 .menu-item {
   min-width: 0;
-  width: 100%;
+  width: 80%;
   text-align: center;
 
   /* FIX: Remove excessive right padding */
@@ -193,9 +193,9 @@ body {
 
 .menu-image {
   display: block;
-  width: 100%;
-  height: 450px;
-  margin: 0 auto 10px;
+  width: 80%;
+  height: 150px;
+  margin-bottom: 5px;
 
   background: var(--cream-dark);
 
@@ -211,7 +211,7 @@ body {
 }
 
 .item-title-row {
-  width: 100%;
+  width: 70%;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -220,7 +220,7 @@ body {
 
 .item-title-row h3 {
   color: #92643F;
-  font-size: 20px;
+  font-size: 15px;
   margin: 0;
   font-weight: 400;
 }
@@ -468,13 +468,13 @@ body {
   }
 
   .item-title-row {
-    width: 100%;
+    width: 70%;
     flex-wrap: wrap;
     gap: 5px;
   }
 
   .item-title-row h3 {
-    font-size: 17px;
+    font-size: 14px;
   }
 
   .item-price {
@@ -550,7 +550,7 @@ body {
   }
 
   .item-title-row h3 {
-    font-size: 16px;
+    font-size: 12px;
   }
 }
 
@@ -570,7 +570,7 @@ body {
   }
 
   .item-title-row h3 {
-    font-size: 19px;
+    font-size: 15px;
   }
 }
 
